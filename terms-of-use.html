@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Terms of Use · Royal Jewel Block Puzzle</title>
-<meta name="description" content="The terms for playing the Royal Jewel Block Puzzle game.">
+<title>Terms of Use · Block Blast Master</title>
+<meta name="description" content="The terms for playing the Block Blast Master game.">
 <style>
   :root {
-    --ruby: #5a142b; --ruby-deep: #2a0715; --ruby-lit: #7a1c3d; --gold: #f2c24f; --gold-ink: #9a6a00; --cream: #fbefd9;
-    --paper: #ffffff; --ink: #1f1a1c; --text: #3a3236; --muted: #6f6468; --rule: #ece4e0; --soft: #faf6f2; --link: #8e1d3f;
+    --navy: #1B2557; --navy-deep: #141B40; --navy-lit: #2B3C80; --gold: #FFC83D; --gold-ink: #B07D00; --cream: #FFFFFF;
+    --paper: #ffffff; --ink: #141B40; --text: #353B57; --muted: #6A7090; --rule: #E6E8F2; --soft: #F5F6FB; --link: #2B3C80;
   }
   * { box-sizing: border-box; }
   html { -webkit-text-size-adjust: 100%; }
@@ -16,15 +16,15 @@
     margin: 0; color: var(--text); background: var(--paper);
     font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   }
-  /* the header carries the game's colours; the document below is plain paper */
+  /* the header carries the game's colours (Classic Night: navy with the yellow accent); the document below is plain paper */
   header {
-    background: radial-gradient(120% 140% at 50% 0%, var(--ruby-lit) 0%, var(--ruby) 45%, var(--ruby-deep) 100%);
+    background: radial-gradient(120% 140% at 50% 0%, var(--navy-lit) 0%, var(--navy) 50%, var(--navy-deep) 100%);
     border-bottom: 3px solid var(--gold); color: var(--cream);
   }
   .head { max-width: 760px; margin: 0 auto; padding: 36px 20px 30px; }
   .brand { color: var(--gold); font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; font-size: 13px; margin: 0 0 8px; }
   h1 { color: var(--cream); font-size: 32px; line-height: 1.2; margin: 0 0 8px; }
-  .meta { color: rgba(251, 239, 217, 0.75); font-size: 14px; margin: 0; }
+  .meta { color: rgba(255, 255, 255, 0.72); font-size: 14px; margin: 0; }
   main { max-width: 760px; margin: 0 auto; padding: 8px 20px 56px; }
   h2 { color: var(--ink); font-size: 20px; margin: 34px 0 8px; padding-bottom: 6px; border-bottom: 1px solid var(--rule); }
   h3 { color: var(--ink); font-size: 16px; margin: 20px 0 4px; }
@@ -41,26 +41,36 @@
   th { color: var(--ink); font-weight: 700; background: var(--soft); }
   .table-wrap { overflow-x: auto; }
   footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 14px; }
-  /* inside the game the settings panel's title bar is the header: the page is the paper below it */
-  body.in-app { font-size: 15px; }
+  /* inside the game (docs/SETTINGS.md): the panel's title bar is the header, and the page wears the app's Classic Night
+     panel, light text on the dark navy with the yellow accent, instead of white paper in a dark frame */
+  body.in-app {
+    font-size: 15px; line-height: 1.6; background: transparent; color: #C9D0EA;
+    --ink: #FFFFFF; --muted: #8E97C2; --rule: rgba(255, 255, 255, 0.08); --soft: #0F1533; --link: #FFC83D; --gold-ink: #FFC83D;
+  }
   body.in-app header { display: none; }
-  body.in-app main { padding: 2px 16px 28px; }
-  body.in-app .summary:first-child { margin-top: 16px; }
+  body.in-app main { padding: 0 4px 24px; }
+  body.in-app h2 { font-size: 17px; margin: 26px 0 8px; }
+  body.in-app h3 { font-size: 15px; }
+  body.in-app .summary { border: none; border-radius: 14px; padding: 14px 16px; margin: 0 0 6px; }
+  body.in-app .summary:first-child { margin-top: 0; }
+  body.in-app a { text-decoration-color: rgba(255, 200, 61, 0.45); }
+  body.in-app th { background: transparent; color: #FFFFFF; }
+  body.in-app footer { font-size: 13px; }
 </style>
 </head>
 <body>
 <header>
   <div class="head">
-    <p class="brand">Royal Jewel Block Puzzle</p>
+    <p class="brand">Block Blast Master</p>
     <h1>Terms of Use</h1>
-    <p class="meta">Effective date: October 19, 2026</p>
+    <p class="meta">Effective date: December 9, 2026</p>
   </div>
 </header>
 <main>
 
   <div class="summary">
-    <p>These terms are an agreement between you and <strong>Everyday App Utility</strong> ("we", "us") about your use of the
-      Royal Jewel Block Puzzle game (the "Game"). By downloading or playing the Game you agree to them. If you do not agree, please
+    <p>These terms are an agreement between you and <strong>Everyday Utility Apps</strong> ("we", "us") about your use of the
+      Block Blast Master game (the "Game"). By downloading or playing the Game you agree to them. If you do not agree, please
       do not use the Game.</p>
   </div>
 
@@ -86,8 +96,8 @@
     restore it.</p>
 
   <h2>4. Ads</h2>
-  <p>The Game is free and is supported by optional rewarded ads (for example, watching an ad to continue a game). Ads are
-    provided by Google AdMob. We are not responsible for the content of ads or for any products, services or websites
+  <p>The Game is free and is supported by ads: a banner at the bottom of the screen while you play, and optional rewarded
+    ads (for example, watching an ad to continue a game). Ads are provided by Google AdMob. We are not responsible for the content of ads or for any products, services or websites
     they promote; your dealings with advertisers are between you and them. A reward is given only when an ad is shown
     in full; if an ad is not available, the reward may not be offered.</p>
 
@@ -98,12 +108,12 @@
   <h2>6. Ownership</h2>
   <p>The Game, including its code, design, graphics, sounds, music, text and names, belongs to us or our licensors and is
     protected by intellectual property laws. Apart from the licence in section 1, these terms do not give you any rights
-    in it. The Game includes the Nunito and Lilita One fonts under the SIL Open Font License.</p>
+    in it. The Game includes the Nunito font under the SIL Open Font License.</p>
 
   <h2>7. Updates and availability</h2>
   <p>We may update, change or remove features of the Game, including levels, seasons and themes, at any time. Some
-    updates may be needed to keep playing. We may stop offering the Game, in whole or in part, at any time. Parts of the
-    Game, such as ads, need an internet connection.</p>
+    updates may be needed to keep playing. We may stop offering the Game, in whole or in part, at any time. The Game needs
+    an internet connection to play.</p>
 
   <h2>8. Disclaimer</h2>
   <p>The Game is provided "as is" and "as available". To the fullest extent permitted by law, we make no warranties of
@@ -128,7 +138,7 @@
     If you keep playing after an update, you accept the new terms.</p>
 
   <h2>12. Contact</h2>
-  <p><strong>Everyday App Utility</strong><br>Email: <a href="mailto:everydayapputility@gmail.com">everydayapputility@gmail.com</a></p>
+  <p><strong>Everyday Utility Apps</strong><br>Email: <a href="mailto:everydayapputility@gmail.com">everydayapputility@gmail.com</a></p>
 
   <footer>See also the <a href="privacy-policy.html">Privacy Policy</a>.</footer>
 </main>
