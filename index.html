@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Block Star: Block Master · Free offline block puzzle for Android</title>
+<meta name="description" content="Block Star is a free block puzzle for Android. Fit the piece, clear the line and keep your combo climbing. Plays offline, under 10 MB. Try the board right here.">
+<link rel="canonical" href="https://blockspuzzleroyal.vercel.app/">
+<meta name="theme-color" content="#35509A">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Block Star: Block Master">
+<meta property="og:description" content="Make it fit. The free offline block puzzle where every clear feeds your combo.">
+<meta property="og:url" content="https://blockspuzzleroyal.vercel.app/">
+<meta property="og:image" content="https://blockspuzzleroyal.vercel.app/assets/share.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon-48.png" sizes="48x48"><link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="preload" href="assets/nunito.woff" as="font" type="font/woff" crossorigin>
+<link rel="modulepreload" href="play.js"><link rel="modulepreload" href="gl.js"><link rel="modulepreload" href="rules.js"><link rel="modulepreload" href="looks.js">
+<link rel="stylesheet" href="site.css">
+<script>(function(r){r.classList.add("js");setTimeout(function(){r.classList.contains("live")||r.classList.add("flat")},5000)})(document.documentElement)</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Block Star: Block Master","operatingSystem":"Android","applicationCategory":"GameApplication","applicationSubCategory":"PuzzleGame","url":"https://blockspuzzleroyal.vercel.app/","installUrl":"https://play.google.com/store/apps/details?id=com.game.block.puzzle.royal","image":"https://blockspuzzleroyal.vercel.app/assets/icon-512.png","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+</head>
+<body>
+<canvas id="world" aria-hidden="true"></canvas>
+<a class="skip" href="#play">Skip to the download</a>
+
+<header>
+  <a class="logo" href="#top" aria-label="Block Star, back to the top"><img src="assets/logo.webp" alt="Block Star" width="440" height="215"></a>
+  <button id="sound" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.6L13 19V5L7.6 9.5z"/><path class="wave" d="M16 8.6a5 5 0 0 1 0 6.8M18.6 6a8.6 8.6 0 0 1 0 12"/></svg><span class="lbl">Sound off</span></button>
+</header>
+
+<nav id="nav" aria-label="Parts of this page">
+  <a href="#top" aria-label="Play the board"></a><a href="#lines" aria-label="Clear lines"></a><a href="#chain" aria-label="Combos"></a><a href="#fifty" aria-label="Fifty looks"></a><a href="#pictures" aria-label="Adventure pictures"></a><a href="#anywhere" aria-label="Plays offline"></a><a href="#play" aria-label="Get the game"></a>
+</nav>
+
+<main>
+<section class="scene hero on" id="top"><div class="pin">
+  <div class="words">
+    <h1 aria-label="Make it fit"><span aria-hidden="true"><i>Make</i> <i>it</i> <i>f<b id="slot">i</b>t</i></span></h1>
+    <p class="lead">Block Star is the free block puzzle where every clear feeds your combo. <span class="real">This board is real. Drag a piece onto it.</span></p>
+    <div class="go"><a class="cta" id="hero-cta" href="https://play.google.com/store/apps/details?id=com.game.block.puzzle.royal&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dhero">Play free on Android</a>
+    <p class="fine">Under 10 MB. Works offline.</p></div>
+  </div>
+  <div class="stage" id="board" tabindex="0" role="application" aria-label="Playable board. Press 1, 2 or 3 to pick a piece, arrow keys to move it, Enter to place it, Escape to put it back.">
+    <div class="hud" aria-hidden="true"><span id="score">0</span><span id="combo"></span></div>
+    <div class="tip" id="tip" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V10l5.5 1.3A2 2 0 0 1 19 13.5l-.8 4.7A3.5 3.5 0 0 1 14.7 21h-2.2a4 4 0 0 1-3-1.3L5 14.8a1.4 1.4 0 0 1 2-2z"/></svg></div>
+  </div>
+  <div id="pad"></div><div id="pops" aria-hidden="true"></div><p id="say" class="sr" aria-live="polite"></p>
+</div></section>
+
+<section class="scene left" id="lines"><div class="pin">
+  <div class="stage"></div>
+  <div class="words"><h2>One piece. Six lines.</h2><p>Fill a row or a column and it breaks away. Line things up, and a single piece can clear six at once.</p><p class="big" id="six" aria-hidden="true">+300</p></div>
+</div></section>
+
+<section class="scene right" id="chain"><div class="pin">
+  <div class="words"><h2>Keep the chain alive.</h2><p>Each clear adds to your combo, and a bigger combo makes the next clear worth more. Reach 15 and the crown is yours.</p><p class="big" id="master"><span class="sr">Combo </span><span aria-hidden="true">Combo&nbsp;<span id="combo-n">5</span></span></p></div>
+  <div class="stage"></div>
+</div></section>
+
+<section class="scene wide" id="fifty"><div class="pin">
+  <div class="words"><h2>Fifty looks.</h2><p>Watermelon, wool, cheese, neon. In the game your best moments unlock the next look, and each one breaks its blocks in its own way. Here you can try them all.</p></div>
+  <div class="stage"></div>
+  <div class="shelf"><p id="look-name" aria-live="polite">Classic Night</p><div id="looks" role="group" aria-label="Choose a look"></div></div>
+</div></section>
+
+<section class="scene left" id="pictures"><div class="pin">
+  <div class="stage"></div>
+  <div class="words"><h2>Every win fills a picture.</h2><p>Adventure has hundreds of levels. Collect the fruit, reach the target score, and each win adds one block until the picture is whole.</p>
+    <p class="big sm" id="won">0 of 27 levels won</p>
+    <div id="pics" role="group" aria-label="Choose a picture"><button type="button" data-p="heart" aria-pressed="true">Heart</button><button type="button" data-p="rocket" aria-pressed="false">Rocket</button><button type="button" data-p="crown" aria-pressed="false">Crown</button><button type="button" data-p="gem" aria-pressed="false">Gem</button><button type="button" data-p="trophy" aria-pressed="false">Trophy</button></div></div>
+</div></section>
+
+<section class="scene right" id="anywhere"><div class="pin">
+  <div class="words"><h2>Plane, metro, power cut.</h2><p>The whole game plays offline, with no timer and no account. It takes less than 10 MB to download, so your photos keep their space.</p></div>
+  <div class="stage"></div>
+</div></section>
+
+<section class="scene end" id="play"><div class="pin">
+  <div class="stage"></div>
+  <div class="words"><h2>Your move.</h2><p>Three pieces are waiting.</p>
+    <div class="go"><a class="cta" href="https://play.google.com/store/apps/details?id=com.game.block.puzzle.royal&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dfinale">Play free on Android</a>
+    <figure class="qr"><img src="assets/qr.svg" alt="Code that opens Block Star on Google Play" width="132" height="132" loading="lazy"><figcaption>On a computer? Point your phone’s camera here.</figcaption></figure></div>
+  </div>
+  <footer><p>Free on Google Play, with ads. Google Play is a trademark of Google LLC.</p><p><a href="privacy-policy.html">Privacy</a><a href="terms-of-use.html">Terms</a><a href="mailto:everydayapputility@gmail.com">Contact</a></p></footer>
+</div></section>
+</main>
+<script type="module" src="play.js"></script>
+</body>
+</html>
